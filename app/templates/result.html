@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="result-container">
+        <h1>Healthcare Outcome Prediction</h1>
+        <div class="result-card">
+            <h2>Prediction: <span>{{ prediction }}</span></h2>
+            {% if prediction == 'Positive' %}
+            <p>The patient is likely to have cardiovascular issues. Please consult a healthcare professional.</p>
+            {% else %}
+            <p>The patient is unlikely to have cardiovascular issues. Keep up the healthy lifestyle!</p>
+            {% endif %}
+        </div>
+        <a href="/" class="button">Predict Again</a>
+    </div>
+</body>
+</html>
